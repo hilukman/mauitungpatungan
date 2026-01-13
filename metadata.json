@@ -1,0 +1,7 @@
+{
+  "name": "[Public] Itung Patungan",
+  "description": "Instantly split bills by scanning receipts. No login required.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
